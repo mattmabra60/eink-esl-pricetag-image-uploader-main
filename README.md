@@ -1,4 +1,4 @@
-# Wi-Fi E-Ink ESL Price Tag Image Uploader (Update)
+# Wi-Fi E-Ink ESL Price Tag Image Uploader
 
 This project uses a Raspberry Pi Pico W to host a wireless web interface for
 uploading and editing images, converting them to a four-color e-paper format,
