@@ -1,0 +1,6 @@
+.DS_Store
+*.uf2
+
+# Local Wi-Fi credentials
+**/secret.h
+
